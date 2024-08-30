@@ -1,6 +1,8 @@
 import unittest
 import subprocess
 
+import utils.transport
+import utils.session
 class TestTranslator(unittest.TestCase):
     def test_output(self):
         # Command to run translator.py script
